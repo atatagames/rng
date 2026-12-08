@@ -1,0 +1,80 @@
+Source-Available Evaluation License
+
+Copyright (c) 2026 SpinGo Games. All rights reserved.
+
+This Software is published solely to enable independent review, auditing,
+and verification of the RNG implementation. Publication of the source code
+does not grant any right to use the Software in any product or service.
+This is a source-available license and not an open source license.
+
+1. Definitions
+
+"Software" means the source code, object code, documentation, and any other
+materials in this repository.
+
+"Licensor" means the copyright holder named above.
+
+"You" means any individual or legal entity that accesses the Software.
+
+2. Grant of Rights
+
+Subject to the terms of this license, the Licensor grants You a limited,
+non-exclusive, non-transferable, non-sublicensable right to:
+
+  a) view and read the Software;
+  b) compile, run, and evaluate the Software locally solely for the
+     purposes of:
+       - security review;
+       - cryptographic or statistical analysis;
+       - interoperability assessment;
+       - independent auditing; and
+       - verification of the integrity and fairness of the RNG.
+
+3. Restrictions
+
+Except as expressly permitted in Section 2, You may NOT:
+
+  a) use the Software, in whole or in part, in any product, service, or
+     project, whether commercial or non-commercial;
+  b) create derivative works of the Software or incorporate any portion of
+     the Software into another software product;
+  c) redistribute the Software or distribute copies of the Software;
+  d) deploy, host, or operate the Software as part of any production
+     system or online service;
+  e) modify, translate, or adapt the Software, except as strictly necessary
+     to compile and run it for evaluation under Section 2(b);
+  f) remove or alter any copyright, license, or attribution notices;
+  g) use the Software to train, fine-tune, or evaluate machine learning
+     models.
+
+4. No Other Rights
+
+All rights not expressly granted in this license are reserved by the
+Licensor. This license does not grant You any rights to patents,
+trademarks, or trade secrets of the Licensor. This is not an open source
+license.
+
+5. Termination
+
+This license terminates automatically and immediately if You breach any of
+its terms. Upon termination, You must destroy all copies of the Software in
+Your possession.
+
+6. Disclaimer of Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+7. Limitation of Liability
+
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OF OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+8. Separate Agreements
+
+Any use of the Software beyond the rights granted in Section 2 requires a
+separate written agreement with the Licensor. Contact the Licensor to
+obtain such an agreement.
